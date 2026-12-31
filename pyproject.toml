@@ -1,17 +1,30 @@
 [project]
-name = "generalist-gaming-agent"
+name = "my-gaming-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Agent for the Kaggle Generalist Gaming Agent (GGA) competition"
+keywords = ["kaggle", "agent", "games", "playwright"]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
 readme = "README.md"
 authors = [
     { name = "arantza-ponce", email = "arantza.parra2004@gmail.com" }
 ]
-requires-python = ">=3.9"
-dependencies = []
+requires-python = ">=3.11"
+dependencies = [
+    "generalist-gaming-agent",
+]
 
 [project.scripts]
-generalist-gaming-agent = "generalist_gaming_agent:main"
+my-gaming-agent = "my_gaming_agent:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
+
+[tool.uv.sources]
+generalist-gaming-agent = { path = "generalist_gaming_agent-0.1.3.tar.gz" }
