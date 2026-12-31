@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+runs/
+*.whl
+generalist_gaming_agent-*.tar.gz
